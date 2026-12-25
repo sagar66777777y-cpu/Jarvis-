@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Voice Assistant Studio",
+  "description": "Live Jarvis 3D Fibonacci dot-sphere orb preview, adaptive vector icon studio, and complete com.jarvis.assistant Kotlin + Jetpack Compose Android project generator.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
